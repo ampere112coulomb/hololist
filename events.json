@@ -8,14 +8,6 @@
     "href": "https://hololive.hololivepro.com/events/popup-2610/"
   },
   {
-    "title": "ReGLOSS AR LIVE「X-ReCHORD」",
-    "dateLabel": "2026.11.29Sun",
-    "start": "2026-11-29",
-    "end": "2026-11-29",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/09/260912_main.webp",
-    "href": "https://hololive.hololivepro.com/events/x-rechord/"
-  },
-  {
     "title": "Hakos Baelz 1st Concert “REGALIA”",
     "dateLabel": "2026.12.1Tue",
     "start": "2026-12-01",
@@ -54,6 +46,14 @@
     "end": "2027-02-14",
     "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/261113_main.png",
     "href": "https://hololive.hololivepro.com/events/hyakka-ryoran-ayafubumi/"
+  },
+  {
+    "title": "雪花ラミィ1st LIVE “Promesse de neige” Supported By 明利酒類",
+    "dateLabel": "2027.2.26Fri",
+    "start": "2027-02-26",
+    "end": "2027-02-26",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/261129_main_3jnfd92.webp",
+    "href": "https://hololive.hololivepro.com/events/promesse-de-neige/"
   },
   {
     "title": "hololive SUPER EXPO 2027 Supported By BANDAI & hololive 8th fes. Brand-New Fanfare Supported By...",
