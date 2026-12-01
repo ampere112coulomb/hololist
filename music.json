@@ -1,5 +1,33 @@
 [
   {
+    "id": "876",
+    "title": "カイセイノウタ",
+    "artist": "風真いろは",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/SongofRebirth.png",
+    "href": "https://hololive.hololivepro.com/music/876/"
+  },
+  {
+    "id": "867",
+    "title": "Gratitune",
+    "artist": "ReGLOSS",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/Gratitune.png",
+    "href": "https://hololive.hololivepro.com/music/867/"
+  },
+  {
+    "id": "875",
+    "title": "好きにしてやる",
+    "artist": "虎金妃笑虎",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/Sukinishiteyaru.png",
+    "href": "https://hololive.hololivepro.com/music/875/"
+  },
+  {
+    "id": "076",
+    "title": "The LEGENDARY",
+    "artist": "鷹嶺ルイ",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/TheLEGENDARY.png",
+    "href": "https://hololive.hololivepro.com/music/076/"
+  },
+  {
     "id": "874",
     "title": "残念上等ラプソディ",
     "artist": "ラプラス・ダークネス",
@@ -110,33 +138,5 @@
     "artist": "Anya Melfissa",
     "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/EverlastingknifeLo-fiver.png",
     "href": "https://hololive.hololivepro.com/music/860/"
-  },
-  {
-    "id": "839",
-    "title": "神ツモ☆ドラドラ伝説",
-    "artist": "アキ・ローゼンタール, 白上フブキ, 宝鐘マリン, 一条莉々華",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/Kami-TsumoDoraDoraDensetsu.png",
-    "href": "https://hololive.hololivepro.com/music/839/"
-  },
-  {
-    "id": "857",
-    "title": "Pong de Ding",
-    "artist": "ロボ子さん",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/PongdeDing.png",
-    "href": "https://hololive.hololivepro.com/music/857/"
-  },
-  {
-    "id": "080",
-    "title": "Mirror Mirror",
-    "artist": "Hakos Baelz",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/MirrorMirror.png",
-    "href": "https://hololive.hololivepro.com/music/080/"
-  },
-  {
-    "id": "856",
-    "title": "せんしゅセンセーション",
-    "artist": "夏色まつり",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/SenshuSensation.png",
-    "href": "https://hololive.hololivepro.com/music/856/"
   }
 ]
