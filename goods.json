@@ -1,8 +1,18 @@
 [
   {
+    "title": "holoSynQ WINTER COLLECTION",
+    "image": "https://shop.hololivepro.com/cdn/shop/files/R_holo_holoSynQ_20HOL_banner_JP_261030_ol_2.png?crop=center&height=240&v=1796100191&width=240",
+    "href": "https://shop.hololivepro.com/products/holosynq_wintercollection"
+  },
+  {
     "title": "コヨリニウム完全生産限定版 hololive Official Edition",
     "image": "https://shop.hololivepro.com/cdn/shop/files/20261203_Koyorenium_1_JP.png?crop=center&height=240&v=1796030095&width=240",
     "href": "https://shop.hololivepro.com/products/hakuikoyori_koyorenium_productionlimited_hololiveofficialedition"
+  },
+  {
+    "title": "クレイジー・オリー 活動6周年記念",
+    "image": "https://shop.hololivepro.com/cdn/shop/files/holo_KureijiOllie_6th_banner_JP_261126_ol_2.png?crop=center&height=240&v=1796016012&width=240",
+    "href": "https://shop.hololivepro.com/products/kureijiollie_anniversary_6th"
   },
   {
     "title": "ホロライブ クリスマスボイス2026 ——銀華の余白を埋める、ふたりの体温。",
@@ -88,15 +98,5 @@
     "title": "ネリッサ・レイヴンクロフト 誕生日記念2026",
     "image": "https://shop.hololivepro.com/cdn/shop/files/holo_Nerissa_20Ravencroft_BC_banner_JP_1113_2.png?crop=center&height=240&v=1794967665&width=240",
     "href": "https://shop.hololivepro.com/products/nerissaravencroft_birthday_2026"
-  },
-  {
-    "title": "IRyS 活動5周年記念",
-    "image": "https://shop.hololivepro.com/cdn/shop/files/holo_BC_banner_IRyS_JP_261118_ol_2.png?crop=center&height=240&v=1794990329&width=240",
-    "href": "https://shop.hololivepro.com/products/irys_anniversary_5th"
-  },
-  {
-    "title": "響咲リオナ 50万人記念",
-    "image": "https://shop.hololivepro.com/cdn/shop/files/holo_IsakiRiona_500k_banner_JP_261119_ol_2.png?crop=center&height=240&v=1795147610&width=240",
-    "href": "https://shop.hololivepro.com/products/isakiriona_subscribers_500k"
   }
 ]
