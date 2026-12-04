@@ -1,5 +1,12 @@
 [
   {
+    "id": "031",
+    "title": "Chemical Spark",
+    "artist": "博衣こより",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/ChemicalSpark.png",
+    "href": "https://hololive.hololivepro.com/music/031/"
+  },
+  {
     "id": "876",
     "title": "カイセイノウタ",
     "artist": "風真いろは",
@@ -131,12 +138,5 @@
     "artist": "Vestia Zeta",
     "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/VZ.png",
     "href": "https://hololive.hololivepro.com/music/090/"
-  },
-  {
-    "id": "860",
-    "title": "Everlasting knife Lo-fi ver.",
-    "artist": "Anya Melfissa",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/EverlastingknifeLo-fiver.png",
-    "href": "https://hololive.hololivepro.com/music/860/"
   }
 ]
