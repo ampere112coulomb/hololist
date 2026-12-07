@@ -1,8 +1,23 @@
 [
   {
+    "title": "大神ミオ 活動8周年記念",
+    "image": "https://shop.hololivepro.com/cdn/shop/files/holo_BC_banner_Ookami_20Mio_JP_261127_ol_2.png?crop=center&height=240&v=1796203448&width=240",
+    "href": "https://shop.hololivepro.com/products/ookamimio_anniversary_8th"
+  },
+  {
     "title": "アーニャ・メルフィッサ 新衣装＆活動6周年記念",
     "image": "https://shop.hololivepro.com/cdn/shop/files/holo_AnyaMelfissa_6th_banner_JP_1203_2.png?crop=center&height=240&v=1796353981&width=240",
     "href": "https://shop.hololivepro.com/products/anyamelfissa_newoutfit_anniversary_6th"
+  },
+  {
+    "title": "大神ミオ 3rd Album『WOLFMARE』通常盤",
+    "image": "https://shop.hololivepro.com/cdn/shop/files/20261207_Mio_3rdAL_Regular_SQ_JP.png?crop=center&height=240&v=1796294278&width=240",
+    "href": "https://shop.hololivepro.com/products/ookamimio_3rdalbum_wolfmare_regular"
+  },
+  {
+    "title": "大神ミオ 3rd Album『WOLFMARE』完全生産限定盤",
+    "image": "https://shop.hololivepro.com/cdn/shop/files/20261207_Mio_3rdAL_Limited_SQ1_JP.png?crop=center&height=240&v=1796294278&width=240",
+    "href": "https://shop.hololivepro.com/products/ookamimio_3rdalbum_wolfmare_limited"
   },
   {
     "title": "holoSynQ WINTER COLLECTION",
@@ -83,20 +98,5 @@
     "title": "鷹嶺ルイ 活動5周年記念",
     "image": "https://shop.hololivepro.com/cdn/shop/files/holo_TakaneLui_5th_banner_JP_1125_2.png?crop=center&height=240&v=1795659964&width=240",
     "href": "https://shop.hololivepro.com/products/takanelui_anniversary_5th"
-  },
-  {
-    "title": "博衣こより 活動5周年記念",
-    "image": "https://shop.hololivepro.com/cdn/shop/files/holo_banner_HakuiKoyori_5th_JP_261124_2.png?crop=center&height=240&v=1795576320&width=240",
-    "href": "https://shop.hololivepro.com/products/hakuikoyori_anniversary_5th"
-  },
-  {
-    "title": "アソビ★まわり隊！のGURU★GROOVE 02",
-    "image": "https://shop.hololivepro.com/cdn/shop/files/holo_GURU_GROOVE_02_banner_JP_261118_ol_2.png?crop=center&height=240&v=1795488596&width=240",
-    "href": "https://shop.hololivepro.com/products/asobimawari-tai_gurugroove_02"
-  },
-  {
-    "title": "ラプラス・ダークネス 活動5周年記念",
-    "image": "https://shop.hololivepro.com/cdn/shop/files/holo_BC_banner_La_Darknesss_JP_261120_2.png?crop=center&height=240&v=1796183959&width=240",
-    "href": "https://shop.hololivepro.com/products/la-darknesss_anniversary_5th"
   }
 ]
