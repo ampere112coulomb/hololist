@@ -1,5 +1,19 @@
 [
   {
+    "id": "878",
+    "title": "光の礫",
+    "artist": "大神ミオ",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/graveloflight.png",
+    "href": "https://hololive.hololivepro.com/music/878/"
+  },
+  {
+    "id": "877",
+    "title": "exordium.",
+    "artist": "Anya Melfissa",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/exordium.png",
+    "href": "https://hololive.hololivepro.com/music/877/"
+  },
+  {
     "id": "031",
     "title": "Chemical Spark",
     "artist": "博衣こより",
@@ -124,19 +138,5 @@
     "artist": "いろはにほへっと あやふぶみ",
     "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/GokurakuGokigenEnbiyori.png",
     "href": "https://hololive.hololivepro.com/music/864/"
-  },
-  {
-    "id": "861",
-    "title": "BOUNCE BACK！",
-    "artist": "FLOW GLOW",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/BOUNCEBACK%EF%BC%81.png",
-    "href": "https://hololive.hololivepro.com/music/861/"
-  },
-  {
-    "id": "090",
-    "title": "V/Z",
-    "artist": "Vestia Zeta",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/VZ.png",
-    "href": "https://hololive.hololivepro.com/music/090/"
   }
 ]
