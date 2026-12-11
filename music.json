@@ -1,5 +1,33 @@
 [
   {
+    "id": "885",
+    "title": "PeCHA KuCHA",
+    "artist": "Kobo Kanaeru",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/PeCHAKuCHA.png",
+    "href": "https://hololive.hololivepro.com/music/885/"
+  },
+  {
+    "id": "886",
+    "title": "Full Bloom",
+    "artist": "Hakos Baelz",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/FullBloom.png",
+    "href": "https://hololive.hololivepro.com/music/886/"
+  },
+  {
+    "id": "887",
+    "title": "RE:iGN",
+    "artist": "AZKi",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/REiGN.png",
+    "href": "https://hololive.hololivepro.com/music/887/"
+  },
+  {
+    "id": "884",
+    "title": "キツネノウタゲ",
+    "artist": "白上フブキ",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/KitsunenoUtage.png",
+    "href": "https://hololive.hololivepro.com/music/884/"
+  },
+  {
     "id": "878",
     "title": "光の礫",
     "artist": "大神ミオ",
@@ -110,33 +138,5 @@
     "artist": "Kaela Kovalskia",
     "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/ForgeMySoul.png",
     "href": "https://hololive.hololivepro.com/music/872/"
-  },
-  {
-    "id": "865",
-    "title": "Braver",
-    "artist": "雪花ラミィ",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/Braver.png",
-    "href": "https://hololive.hololivepro.com/music/865/"
-  },
-  {
-    "id": "866",
-    "title": "画面の中と向こうの君へ",
-    "artist": "AZKi",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/OnBothSides.png",
-    "href": "https://hololive.hololivepro.com/music/866/"
-  },
-  {
-    "id": "858",
-    "title": "サウダーデ",
-    "artist": "癒月ちょこ",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/Saudade.png",
-    "href": "https://hololive.hololivepro.com/music/858/"
-  },
-  {
-    "id": "864",
-    "title": "極楽ごきげん縁日和",
-    "artist": "いろはにほへっと あやふぶみ",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/GokurakuGokigenEnbiyori.png",
-    "href": "https://hololive.hololivepro.com/music/864/"
   }
 ]
