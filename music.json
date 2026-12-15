@@ -1,5 +1,26 @@
 [
   {
+    "id": "881",
+    "title": "Bite The Mind",
+    "artist": "癒月ちょこ",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/BiteTheMind.png",
+    "href": "https://hololive.hololivepro.com/music/881/"
+  },
+  {
+    "id": "880",
+    "title": "Rainmaker",
+    "artist": "Kobo Kanaeru",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/Rainmaker.png",
+    "href": "https://hololive.hololivepro.com/music/880/"
+  },
+  {
+    "id": "888",
+    "title": "Fear and Hope",
+    "artist": "Nerissa Ravencroft",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/FearandHope.png",
+    "href": "https://hololive.hololivepro.com/music/888/"
+  },
+  {
     "id": "885",
     "title": "PeCHA KuCHA",
     "artist": "Kobo Kanaeru",
@@ -117,26 +138,5 @@
     "artist": "獅白ぼたん",
     "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/Amaryllis.png",
     "href": "https://hololive.hololivepro.com/music/870/"
-  },
-  {
-    "id": "869",
-    "title": "Shallow Shadow",
-    "artist": "常闇トワ",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/ShallowShadow.png",
-    "href": "https://hololive.hololivepro.com/music/869/"
-  },
-  {
-    "id": "871",
-    "title": "CORE//UNBREAKABLE",
-    "artist": "Koseki Bijou",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/COREUNBREAKABLE.png",
-    "href": "https://hololive.hololivepro.com/music/871/"
-  },
-  {
-    "id": "872",
-    "title": "Forge My Soul",
-    "artist": "Kaela Kovalskia",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/ForgeMySoul.png",
-    "href": "https://hololive.hololivepro.com/music/872/"
   }
 ]

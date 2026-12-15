@@ -20,6 +20,11 @@
     "href": "https://shop.hololivepro.com/products/holodori_miniholomem_acrylicstand_sodapoplagoon"
   },
   {
+    "title": "水宮枢 観察者グッズ",
+    "image": "https://shop.hololivepro.com/cdn/shop/files/holo_BC_banner_Mizumiya_20Su_JP_261208_ol_2.png?crop=center&height=240&v=1796865541&width=240",
+    "href": "https://shop.hololivepro.com/products/mizumiyasu_observer"
+  },
+  {
     "title": "Situation hololive -Your Birthday-",
     "image": "https://shop.hololivepro.com/cdn/shop/files/holo_Situation_hololive_-Your_20Birthday-_banner_JP_1208_ol_2.png?crop=center&height=240&v=1796788361&width=240",
     "href": "https://shop.hololivepro.com/products/situationhololive_yourbirthday"
@@ -30,9 +35,19 @@
     "href": "https://shop.hololivepro.com/products/hololivegamers_anniversary_2026"
   },
   {
+    "title": "ホロライブ 日常ささやき「酔っちゃった、甘えてもいい？」ボイス",
+    "image": "https://shop.hololivepro.com/cdn/shop/files/20261215_TipsyandNeedingYou_JP_02.png?crop=center&height=240&v=1796775905&width=240",
+    "href": "https://shop.hololivepro.com/products/hololive_asmr_tipsyandneedingyou"
+  },
+  {
     "title": "シオリ・ノヴェラ シスター・シオリのサンデー・クリアランスグッズ",
     "image": "https://shop.hololivepro.com/cdn/shop/files/holo_SisterShiori_banner_JP_261210_2.png?crop=center&height=240&v=1796901850&width=240",
     "href": "https://shop.hololivepro.com/products/shiorinovella_sistershiori_sundayclearance"
+  },
+  {
+    "title": "ホロライブ 日常ささやき「酔っちゃった、甘えてもいい？」ボイス 1月カレンダーブロマイド",
+    "image": "https://shop.hololivepro.com/cdn/shop/files/20261215_TipsyandNeedingYou_calendar_photo_card_JP_02.png?crop=center&height=240&v=1796691781&width=240",
+    "href": "https://shop.hololivepro.com/products/hololive_tipsyandneedingyou_januarycalendar"
   },
   {
     "title": "百鬼あやめ 誕生日記念2026",
@@ -83,20 +98,5 @@
     "title": "holoSynQ WINTER COLLECTION",
     "image": "https://shop.hololivepro.com/cdn/shop/files/R_holo_holoSynQ_20HOL_banner_JP_261030_ol_2.png?crop=center&height=240&v=1796100191&width=240",
     "href": "https://shop.hololivepro.com/products/holosynq_wintercollection"
-  },
-  {
-    "title": "コヨリニウム完全生産限定版 hololive Official Edition",
-    "image": "https://shop.hololivepro.com/cdn/shop/files/20261203_Koyorenium_1_JP.png?crop=center&height=240&v=1796030095&width=240",
-    "href": "https://shop.hololivepro.com/products/hakuikoyori_koyorenium_productionlimited_hololiveofficialedition"
-  },
-  {
-    "title": "クレイジー・オリー 活動6周年記念",
-    "image": "https://shop.hololivepro.com/cdn/shop/files/holo_KureijiOllie_6th_banner_JP_261126_ol_2.png?crop=center&height=240&v=1796016012&width=240",
-    "href": "https://shop.hololivepro.com/products/kureijiollie_anniversary_6th"
-  },
-  {
-    "title": "ホロライブ クリスマスボイス2026 ——銀華の余白を埋める、ふたりの体温。",
-    "image": "https://shop.hololivepro.com/cdn/shop/files/20261203_Christmas_20Voice_202026_JP_02.png?crop=center&height=240&v=1795685933&width=240",
-    "href": "https://shop.hololivepro.com/products/hololive_christmasaudiostory_2026"
   }
 ]
