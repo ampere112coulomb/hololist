@@ -1,5 +1,12 @@
 [
   {
+    "id": "883",
+    "title": "Observer",
+    "artist": "水宮枢",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/Observer.png",
+    "href": "https://hololive.hololivepro.com/music/883/"
+  },
+  {
     "id": "881",
     "title": "Bite The Mind",
     "artist": "癒月ちょこ",
@@ -131,12 +138,5 @@
     "artist": "夏色まつり, Vestia Zeta, Nerissa Ravencroft, 儒烏風亭らでん, 轟はじめ",
     "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/KaienSpectacle.png",
     "href": "https://hololive.hololivepro.com/music/873/"
-  },
-  {
-    "id": "870",
-    "title": "アマリリス",
-    "artist": "獅白ぼたん",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/Amaryllis.png",
-    "href": "https://hololive.hololivepro.com/music/870/"
   }
 ]
