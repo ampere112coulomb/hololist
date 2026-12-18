@@ -1,5 +1,54 @@
 [
   {
+    "id": "891",
+    "title": "Burning hope",
+    "artist": "IRyS",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/Burninghope.png",
+    "href": "https://hololive.hololivepro.com/music/891/"
+  },
+  {
+    "id": "892",
+    "title": "Halulu",
+    "artist": "Pavolia Reine",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/Halulu.png",
+    "href": "https://hololive.hololivepro.com/music/892/"
+  },
+  {
+    "id": "890",
+    "title": "前略、君に捧げるらびゅそんぐ！",
+    "artist": "桃鈴ねね",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/DearYouALoveSongJustforYou.png",
+    "href": "https://hololive.hololivepro.com/music/890/"
+  },
+  {
+    "id": "893",
+    "title": "ぺこらいざー",
+    "artist": "兎田ぺこら",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/PEKORISER.png",
+    "href": "https://hololive.hololivepro.com/music/893/"
+  },
+  {
+    "id": "889",
+    "title": "微熱",
+    "artist": "ロボ子さん",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/slightfever.png",
+    "href": "https://hololive.hololivepro.com/music/889/"
+  },
+  {
+    "id": "894",
+    "title": "Holiday Dream",
+    "artist": "さくらみこ, 姫森ルーナ, Ninomae Ina'nis, Shiori Novella",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/HolidayDream.png",
+    "href": "https://hololive.hololivepro.com/music/894/"
+  },
+  {
+    "id": "862",
+    "title": "ふたりはだぶちーず！",
+    "artist": "さくらみこ, 桃鈴ねね",
+    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/FUTARIWADOUBLECHEESE.png",
+    "href": "https://hololive.hololivepro.com/music/862/"
+  },
+  {
     "id": "883",
     "title": "Observer",
     "artist": "水宮枢",
@@ -89,54 +138,5 @@
     "artist": "ReGLOSS",
     "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/Gratitune.png",
     "href": "https://hololive.hololivepro.com/music/867/"
-  },
-  {
-    "id": "875",
-    "title": "好きにしてやる",
-    "artist": "虎金妃笑虎",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/Sukinishiteyaru.png",
-    "href": "https://hololive.hololivepro.com/music/875/"
-  },
-  {
-    "id": "076",
-    "title": "The LEGENDARY",
-    "artist": "鷹嶺ルイ",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/TheLEGENDARY.png",
-    "href": "https://hololive.hololivepro.com/music/076/"
-  },
-  {
-    "id": "874",
-    "title": "残念上等ラプソディ",
-    "artist": "ラプラス・ダークネス",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/zannenzyoutourapusodexi.png",
-    "href": "https://hololive.hololivepro.com/music/874/"
-  },
-  {
-    "id": "868",
-    "title": "ヒカリノ海ヘ",
-    "artist": "白銀ノエル",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/HikarinoUmie.png",
-    "href": "https://hololive.hololivepro.com/music/868/"
-  },
-  {
-    "id": "851",
-    "title": "Reverberate",
-    "artist": "響咲リオナ",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/Reverberate.png",
-    "href": "https://hololive.hololivepro.com/music/851/"
-  },
-  {
-    "id": "798",
-    "title": "ビギナーズ・ハイ",
-    "artist": "大神ミオ",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/BeginnersHigh.png",
-    "href": "https://hololive.hololivepro.com/music/798/"
-  },
-  {
-    "id": "873",
-    "title": "怪宴スペクタクル",
-    "artist": "夏色まつり, Vestia Zeta, Nerissa Ravencroft, 儒烏風亭らでん, 轟はじめ",
-    "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/KaienSpectacle.png",
-    "href": "https://hololive.hololivepro.com/music/873/"
   }
 ]
